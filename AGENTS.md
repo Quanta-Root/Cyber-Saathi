@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## CyberSaathi
+- Scam analysis: server fn `src/lib/analyse.functions.ts` uses AI Gateway (openai/gpt-6-astra, JSON schema); on any failure falls back to `src/lib/scam-rules.ts`. Why: always return a result, labelled with its source.
+- Voice in/out uses browser Web Speech APIs only on user tap. Why: no continuous recording, zero cost.
