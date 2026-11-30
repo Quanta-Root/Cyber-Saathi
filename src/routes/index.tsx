@@ -4,6 +4,7 @@ import { useMutation } from "@tanstack/react-query";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { analyseSituation } from "../lib/analyse.functions";
 import type { Analysis } from "../lib/scam-types";
+import { Awareness } from "../components/Awareness";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -177,6 +178,7 @@ function Index() {
               {mutation.isError && <p role="alert" className="mt-2 text-sm text-destructive">Something went wrong. Please try again.</p>}
             </form>
             <p className="mt-6 rounded-2xl bg-secondary p-4 text-sm text-secondary-foreground">🔒 {t.never}</p>
+            <Awareness lang={lang} />
           </section>
         ) : (
           <section className="pt-8" aria-live="polite">
