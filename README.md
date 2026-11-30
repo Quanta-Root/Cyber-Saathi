@@ -1,54 +1,185 @@
-# Cyber Saathi Scam Sense
+# CyberSaathi 🛡️
+### Your Voice. Your Safety. Your Digital Shield.
 
-Build a modern, mobile-friendly application called CyberSaathi, a voice-first AI cyber safety companion for ordinary people in India.
+CyberSaathi is a voice-first cybersecurity awareness companion designed to help everyday users in India recognise potential online scams, understand digital threats, and make safer decisions.
 
-The goal is to help people identify potential online scams and understand how to protect themselves without needing technical knowledge.
+From suspicious SMS messages to misleading offers and potential phishing attempts, CyberSaathi aims to make cybersecurity easier to understand and accessible through natural language and voice interaction.
 
-Build one complete, functional user journey:
+> **Think before you trust. Speak before you click.**
 
-Create a welcoming home screen with the CyberSaathi name, a short introduction, and a large microphone button labelled "Ask CyberSaathi".
+---
 
-Allow users to describe suspicious messages or situations using their voice. Use browser-supported speech recognition where available, with a text input fallback.
+## ✨ What CyberSaathi Offers
 
-Convert speech into text and analyse the user's description for potential scams, including fake bank messages, KYC fraud, OTP theft, UPI scams, phishing, and impersonation.
+### 🎙️ Voice-First Cyber Safety
+- Interact with CyberSaathi using voice input.
+- Convert spoken queries into text for analysis.
+- Receive simple, understandable explanations.
+- Request spoken responses when needed.
 
-Display a clear risk level: Low, Medium, or High.
+### 🔍 Suspicious Message Analysis
+Submit a suspicious message and get:
+- A risk assessment: Low, Medium, or High.
+- Potential warning signs and suspicious phrases.
+- An explanation of why the message may be risky.
+- Practical recommendations on what to do next.
 
-Explain the suspicious signs in simple language and highlight potentially dangerous phrases.
+### 🎯 Spot the Scam
+Test your cybersecurity awareness through interactive scenarios. Learn to distinguish potentially fraudulent messages from legitimate communication.
 
-Provide practical next steps to help the user stay safe.
+### 📚 Cyber Awareness Centre
+Explore cybersecurity awareness resources, safety guidelines, and educational content designed to help users develop safer digital habits.
 
-Read the response aloud using text-to-speech where supported.
+### 🇮🇳 Designed for Everyday India
+CyberSaathi is built around common digital safety concerns, including:
+- UPI-related fraud
+- Fake KYC updates
+- Phishing messages
+- Impersonation scams
+- Fraudulent rewards and offers
+- Suspicious links and urgent payment requests
 
-Allow users to analyse another situation easily.
+---
 
-Support English, Hindi, and Hinglish where possible.
+## 🧠 How It Works
 
-Use AI for analysis if available, with a rule-based fallback. Never pretend a real security or threat-intelligence check happened if it did not. Make it clear that risk assessments are not guarantees.
+```text
+       USER
+         |
+         v
+  Voice / Text Input
+         |
+         v
+  Speech-to-Text
+         |
+         v
+  Message Analysis
+         |
+         v
+  Risk Classification
+    /      |      \
+  LOW    MEDIUM   HIGH
+    \      |      /
+         v
+  Explanation & Safety
+     Recommendations
+         |
+         v
+   Optional Voice Output
+```
 
-Design the interface to feel friendly and trustworthy, using deep navy blue, teal accents, and amber or red warning indicators. Keep the interface clean, accessible, and responsive.
+CyberSaathi aims to turn complicated cybersecurity warnings into explanations that ordinary users can understand and act upon.
 
-Do not continuously record audio. Request microphone permission only when needed. Never ask for OTPs, passwords, UPI PINs, or banking credentials.
+---
 
-Prioritise a genuinely working end-to-end experience over additional features or decorative animations. This is a hackathon prototype, not a full commercial product.
+## 🔐 Security & Privacy Principles
 
-This project was built with [Lovable](https://lovable.dev).
+Cybersecurity awareness tools should not create additional security risks.
 
-## Build with Lovable
+CyberSaathi follows these principles:
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/bcdf42ed-d232-4828-9dc4-88e0481fab1b).
+- Never share your OTP, UPI PIN, passwords, or banking credentials.
+- Do not treat a risk assessment as a guarantee that a message is safe or fraudulent.
+- Verify important financial and banking communications through official channels.
+- Avoid clicking suspicious links or sharing sensitive information.
+- Microphone access should be user-initiated rather than continuously active.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+---
 
-## Development
+## ⚙️ Technology
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+The project uses a modern web application architecture, including:
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+- React
+- TypeScript
+- Vite
+- Browser-based voice interaction
+- Speech-to-text and text-to-speech capabilities
+
+The exact analysis implementation and external service dependencies may evolve as development progresses.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/CyberSaathi.git
+```
+
+Enter the project directory:
+
+```bash
+cd CyberSaathi
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
+
+Open the local URL displayed in your terminal.
+
+---
+
+## ⚠️ Important Disclaimer
+
+CyberSaathi is an educational cybersecurity awareness prototype.
+
+Its assessments are indicative and should not be treated as definitive security verdicts. A low-risk result does not guarantee that a message, link, caller, or transaction is legitimate.
+
+For financial cyber fraud in India, contact the national cybercrime helpline **1930** or visit [cybercrime.gov.in](https://cybercrime.gov.in/).
+
+---
+
+## 🛣️ Project Direction
+
+CyberSaathi is being developed as a voice-first digital safety companion.
+
+Future development may explore:
+
+- Improved multilingual voice interaction.
+- More comprehensive scam analysis.
+- Expanded cybersecurity learning resources.
+- Better accessibility for users with limited technical knowledge.
+- More robust threat intelligence integration.
+
+---
+
+## 🤝 Contributing
+
+Suggestions, bug reports, and constructive feedback are welcome.
+
+If you would like to contribute, open an issue or submit a pull request.
+
+---
+
+## 👨‍💻 Project
+
+**CyberSaathi — Voice-First Cyber Safety for Everyone.**
+
+Built for the **India Runs on Voice – 2026** hackathon.
+
+*Making digital safety easier to understand, one conversation at a time.*
+
+---
+
+<p align="center">
+  <b>Stay Alert. Stay Informed. Stay CyberSafe. 🛡️</b>
+</p>
