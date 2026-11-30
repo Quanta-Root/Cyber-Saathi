@@ -159,8 +159,21 @@ function Index() {
 
             <div className="mt-8 flex flex-col items-center">
               <button onClick={toggleMic} aria-pressed={listening}
-                className={`grid size-36 place-items-center rounded-full shadow-lg ring-8 transition-colors focus-visible:outline-hidden focus-visible:ring-ring ${listening ? "bg-destructive text-destructive-foreground ring-destructive/25 animate-pulse" : "bg-primary text-primary-foreground ring-accent/30 hover:bg-primary/90"}`}>
-                <svg aria-hidden viewBox="0 0 24 24" className="size-14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></svg>
+                className={`grid size-36 place-items-center rounded-full shadow-lg ring-8 transition-colors focus-visible:outline-hidden focus-visible:ring-ring ${listening ? "bg-destructive text-destructive-foreground ring-destructive/25 " : "bg-primary text-primary-foreground ring-accent/30 hover:bg-primary/90"}`}>
+                <svg aria-hidden viewBox="0 0 64 64" className={`size-24 ${listening ? "animate-bot-talk" : "animate-bot-float"}`}>
+                  <line x1="32" y1="6" x2="32" y2="14" stroke="currentColor" strokeWidth="3" strokeLinecap="round"/>
+                  <circle cx="32" cy="6" r="4" className="fill-accent animate-pulse"/>
+                  <rect x="12" y="14" width="40" height="34" rx="12" fill="currentColor" opacity="0.95"/>
+                  <rect x="17" y="20" width="30" height="20" rx="8" className="fill-primary"/>
+                  <g className="animate-bot-blink" style={{ transformOrigin: "32px 28px" }}>
+                    <circle cx="25" cy="28" r="3.5" className="fill-accent"/>
+                    <circle cx="39" cy="28" r="3.5" className="fill-accent"/>
+                  </g>
+                  <rect x="27" y="34" width="10" height="2.5" rx="1.25" className={`fill-accent ${listening ? "animate-bot-mouth" : ""}`} style={{ transformOrigin: "32px 35px" }}/>
+                  <rect x="6" y="26" width="6" height="12" rx="3" fill="currentColor"/>
+                  <rect x="52" y="26" width="6" height="12" rx="3" fill="currentColor"/>
+                  <rect x="22" y="50" width="20" height="8" rx="4" fill="currentColor" opacity="0.8"/>
+                </svg>
                 <span className="sr-only">{listening ? t.listening : t.ask}</span>
               </button>
               <p className="mt-4 text-lg font-bold text-primary" aria-live="polite">{listening ? t.listening : t.ask}</p>
