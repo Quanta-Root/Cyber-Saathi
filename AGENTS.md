@@ -32,3 +32,4 @@ use the editor.
 ## CyberSaathi
 - Scam analysis: server fn `src/lib/analyse.functions.ts` uses AI Gateway (openai/gpt-6-astra, JSON schema); on any failure falls back to `src/lib/scam-rules.ts`. Why: always return a result, labelled with its source.
 - Voice in/out uses browser Web Speech APIs only on user tap. Why: no continuous recording, zero cost.
+- Theme: the light/dark choice is stored in localStorage under `cybersaathi-theme` and applied as a `.dark` class on `<html>` by an inline head script in `src/routes/__root.tsx`. Why: no wrong-theme flash on load and the toggle stays hydration-safe; new colours must be semantic tokens in `src/styles.css` so both themes work.

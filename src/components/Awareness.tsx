@@ -47,12 +47,12 @@ export function Awareness({ lang }: { lang: Lang }) {
   return (
     <div className="mt-12 space-y-12">
       <section aria-labelledby="quiz-h">
-        <h2 id="quiz-h" className="text-2xl font-extrabold text-primary">{hi ? "पहचानिए: धोखा या सुरक्षित?" : "Spot the scam"}</h2>
+        <h2 id="quiz-h" className="text-2xl font-extrabold text-primary dark:text-foreground">{hi ? "पहचानिए: धोखा या सुरक्षित?" : "Spot the scam"}</h2>
         <p className="mt-1 text-muted-foreground">{hi ? "हर मैसेज पढ़ें और अपना जवाब चुनें।" : "Read each message and make your guess."}</p>
         <div className="mt-4 rounded-3xl border border-border bg-card p-5 shadow-xs">
           {done ? (
             <div className="text-center">
-              <p className="text-4xl font-extrabold text-primary">{score}/{QUIZ.length}</p>
+              <p className="text-4xl font-extrabold text-primary dark:text-foreground">{score}/{QUIZ.length}</p>
               <p className="mt-2 text-muted-foreground">{hi ? "बहुत बढ़िया! यह जानकारी परिवार के साथ साझा करें।" : "Well done! Share these lessons with your family."}</p>
               <button onClick={restart} className="mt-4 rounded-2xl bg-primary px-6 py-3 font-bold text-primary-foreground hover:bg-primary/90">{hi ? "फिर से खेलें" : "Play again"}</button>
             </div>
@@ -83,7 +83,7 @@ export function Awareness({ lang }: { lang: Lang }) {
       </section>
 
       <section aria-labelledby="vid-h">
-        <h2 id="vid-h" className="text-2xl font-extrabold text-primary">{hi ? "जागरूकता वीडियो" : "Awareness videos"}</h2>
+        <h2 id="vid-h" className="text-2xl font-extrabold text-primary dark:text-foreground">{hi ? "जागरूकता वीडियो" : "Awareness videos"}</h2>
         <p className="mt-1 text-muted-foreground">{hi ? "बैंकों और RBI के छोटे वीडियो — देखें और सीखें।" : "Short videos from banks and RBI — watch and learn."}</p>
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           {VIDEOS.map((v) => (
@@ -111,7 +111,7 @@ export function Awareness({ lang }: { lang: Lang }) {
       </section>
 
       <section aria-labelledby="tips-h">
-        <h2 id="tips-h" className="text-2xl font-extrabold text-primary">{hi ? "याद रखें" : "Golden safety rules"}</h2>
+        <h2 id="tips-h" className="text-2xl font-extrabold text-primary dark:text-foreground">{hi ? "याद रखें" : "Golden safety rules"}</h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {TIPS.map((t) => (
             <div key={t.icon} className="flex items-start gap-3 rounded-2xl bg-secondary p-4 text-secondary-foreground">
